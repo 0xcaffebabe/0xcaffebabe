@@ -24,51 +24,6 @@
 
 </table>
 
-<table>
+## 📖 最近博客
 
-<tr>
-<td valign="top" width="50%">
-
-#### 📖 最近博客
-
-${recent_blogs}    
-
-</td>
-
-<td valign="top" width="50%">
-
-#### 🔋最近AC
-
-${recent_ac}
-
-</td>
-
-</tr>
-
-<tr>
-
-<td valign="top" width="50%">
-
-#### 📝 计划
-
-- [进行中的书单](https://github.com/users/0xcaffebabe/projects/9)
-${book_list}
-
-- [后端学习计划](https://github.com/users/0xcaffebabe/projects/10)
-${backend_task}
-
-- [其他学习计划](https://github.com/users/0xcaffebabe/projects/11)
-${other_task}
-
-<td>
-
-#### 🌴最近提交
-
-${commits}
-
-</td>
-
-</tr>
-
-</table>
-
+${recent_blogs}
